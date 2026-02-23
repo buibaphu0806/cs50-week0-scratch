@@ -16,9 +16,10 @@
 - Breaking a simple task into step-by-step.
 
 ## Reflection
-I realized programming is a product that helps humans solve problems, which is a combination of input, output, and algorithm.
-Besides, it requires computational thinking and problem solving skill with coding
--> Computer Science.
+At first glance, I thought programming was about memorizing syntax and coding.
+After this lecture, I realized it is mainly about structuring logic and breaking problems into smaller parts to change to step-by-step.
+For example, even a simple Scratch game requires defining inputs, an algorithm, and producing outputs.
+This changed how I view programming — it is a way to solve problems that require computational thinking and coding skills.
 
 ## Next Action
 - Complete Scratch project.
